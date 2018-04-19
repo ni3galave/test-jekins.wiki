@@ -1,6 +1,3 @@
-#### To install Asimily need to follow below steps:
-
-***
 For Asimily installation will be considering three hosts in use. 
 1. Target machine 1 will be edge
 1. Target machine 2 will be the onPrem 
@@ -18,6 +15,7 @@ git clone https://github.com/AsimilyInc/db-dumps-lfs.git
 ```
 
 # New installation
+
 #### 1. In this step we will create installation package (tar)
 ```
 * Target3:
