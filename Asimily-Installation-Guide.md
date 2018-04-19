@@ -102,7 +102,8 @@ Check onPrem process is running or not with latest version.
 * Target1 and Target2 machine:  
 ```
 cd /home/<taget_machine_dir>/ 
-rm -rf /home/<taget_machine_dir>/tmp_installation/  && mkdir /home/<taget_machine_dir>/tmp_installation/ 
+rm -rf /home/<taget_machine_dir>/tmp_installation/  
+mkdir /home/<taget_machine_dir>/tmp_installation/ 
 ```
 
 * Target1:  
